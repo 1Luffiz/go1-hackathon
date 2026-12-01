@@ -1,0 +1,24 @@
+{
+  "scene": "/home/jeka/go1-simulator-public/models/mujoco/unitree_go1/scene.xml",
+  "workers": 4,
+  "envs_per_worker": 16,
+  "horizon": 128,
+  "iters": 100000,
+  "seed": 1,
+  "out": null,
+  "resume": null,
+  "smoke": false,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "epochs": 5,
+  "minibatches": 4,
+  "desired_kl": 0.01,
+  "ent_coef": 0.005,
+  "hidden": [
+    256,
+    128,
+    64
+  ],
+  "init_std": 0.7
+}

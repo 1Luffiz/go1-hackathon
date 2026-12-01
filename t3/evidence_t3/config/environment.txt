@@ -1,0 +1,10 @@
+Sun Nov 22 12:09:07 PM MSK 2026
+Linux Eugene 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Python 3.12.3
+ядер: 8
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       839Mi       6.6Gi        51Mi       458Mi       6.8Gi
+matplotlib==3.11.2
+mujoco==3.3.7
+numpy==2.5.5
+torch==2.15.0+cpu
