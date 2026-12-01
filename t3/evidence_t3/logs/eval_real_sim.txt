@@ -1,0 +1,11 @@
+эпизод 1: RESULT {"success": true, "max_forward": 31.718, "t_reach": 8.2, "fell": false, "final": [31.72, 0.29, 0.65, 0.1, 0.64], "speed": 0.35}
+эпизод 2: RESULT {"success": true, "max_forward": 31.118, "t_reach": 8.7, "fell": false, "final": [31.12, 0.29, 1.05, 0.24, 0.28], "speed": 0.35}
+эпизод 3: RESULT {"success": true, "max_forward": 31.237, "t_reach": 8.6, "fell": false, "final": [31.24, 0.29, 1.35, 1.74, 0.07], "speed": 0.35}
+эпизод 4: RESULT {"success": true, "max_forward": 31.293, "t_reach": 8.5, "fell": false, "final": [31.29, 0.29, 0.89, -0.06, 0.32], "speed": 0.35}
+эпизод 5: RESULT {"success": true, "max_forward": 31.723, "t_reach": 8.3, "fell": false, "final": [31.72, 0.29, 0.71, 0.33, -0.04], "speed": 0.35}
+эпизод 6: RESULT {"success": true, "max_forward": 31.035, "t_reach": 8.8, "fell": false, "final": [31.03, 0.29, 0.82, 2.21, -0.59], "speed": 0.35}
+эпизод 7: RESULT {"success": true, "max_forward": 31.07, "t_reach": 8.7, "fell": false, "final": [31.07, 0.3, 1.2, 0.06, 0.16], "speed": 0.35}
+эпизод 8: RESULT {"success": true, "max_forward": 31.737, "t_reach": 8.7, "fell": false, "final": [31.74, 0.29, 1.97, 2.09, 0.09], "speed": 0.35}
+эпизод 9: RESULT {"success": true, "max_forward": 32.03, "t_reach": 8.4, "fell": false, "final": [32.03, 0.29, 1.07, 1.24, 0.5], "speed": 0.35}
+эпизод 10: RESULT {"success": true, "max_forward": 32.656, "t_reach": 8.3, "fell": false, "final": [32.66, 0.28, 0.95, 1.89, 0.31], "speed": 0.35}
+успешных эпизодов: 10 из 10 (скорость 0.35 м/с)
